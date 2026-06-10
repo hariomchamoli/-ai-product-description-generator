@@ -1,4 +1,4 @@
-#AI-Powered E-Commerce Product Description Generator
+AI-Powered E-Commerce Product Description Generator
 
 ## Overview
 This project is an AI-assisted full stack web application designed for small food processing businesses to generate professional and SEO-friendly product descriptions for e-commerce platforms.
